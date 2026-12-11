@@ -160,8 +160,8 @@ messages:
 # The lineup. start is in quotes, local time in the time zone above. id = the file name you give the pack tool.
 sets:
   - {id: dxbuddha,      name: "DxBuddha",             start: "2026-12-19 14:00", pieces: 0}
-  - {id: gnarlie,       name: "Gnarlie",              start: "2026-12-19 15:15", pieces: 0}
-  - {id: frgmntd,       name: "FRGMNTD",              start: "2026-12-19 15:45", pieces: 0}
+  - {id: jamesv,        name: "James V",              start: "2026-12-19 14:30", pieces: 0}
+  - {id: gnarlie,       name: "Gnarlie",              start: "2026-12-19 15:30", pieces: 0}
   - {id: voydoom_moros, name: "Voydoom B2B Moros",    start: "2026-12-19 16:30", pieces: 0}
   - {id: infrno,        name: "INFRNO",               start: "2026-12-19 17:00", pieces: 0}
   - {id: yungsiete,     name: "Yung Siete",           start: "2026-12-19 17:30", pieces: 0}
